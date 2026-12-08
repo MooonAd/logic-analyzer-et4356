@@ -1,0 +1,25 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+    <FileList>
+        <File path="src/pll_120m.v" type="file.verilog" enable="1"/>
+        <File path="src/reset_controller.v" type="file.verilog" enable="1"/>
+        <File path="src/la_clock_reset.v" type="file.verilog" enable="1"/>
+        <File path="src/cal_gen.v" type="file.verilog" enable="1"/>
+        <File path="src/sampler_16ch.v" type="file.verilog" enable="1"/>
+        <File path="src/trigger_unit.v" type="file.verilog" enable="1"/>
+        <File path="src/capture_engine.v" type="file.verilog" enable="1"/>
+        <File path="src/capture_bram_32k.v" type="file.verilog" enable="1"/>
+        <File path="src/crc8.v" type="file.verilog" enable="1"/>
+        <File path="src/crc16.v" type="file.verilog" enable="1"/>
+        <File path="src/uart_rx.v" type="file.verilog" enable="1"/>
+        <File path="src/uart_tx.v" type="file.verilog" enable="1"/>
+        <File path="src/proto_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/la_top.v" type="file.verilog" enable="1"/>
+        <File path="src/la_top.cst" type="file.cst" enable="1"/>
+        <File path="src/la_top.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>

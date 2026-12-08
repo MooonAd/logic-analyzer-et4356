@@ -1,0 +1,29 @@
+# Ignore non-code folders (docs, reference reports, PCB, captures, tooling)
+Docs/
+PCB/
+captures/
+analysis/
+graphify-out/
+.planning/
+.agents/
+AGENTS.md
+LA16_Diagrams.vsdx
+
+# FPGA build, simulation outputs, and user-local IDE files
+fpga/impl/
+fpga/tests/sim/
+fpga/tests/work/
+fpga/*.gprj.user
+*.wlf
+transcript
+
+# ESP32 ESP-IDF build output
+esp32/idf_la_stimulus/build/
+
+# Host Python cache and temporary live test artifacts
+host/__pycache__/
+host/live_cal_test.*
+*.pyc
+*.pyo
+.venv/
+venv/
